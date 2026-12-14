@@ -2,7 +2,8 @@
 
 1. Create Campus Events using Node.js, Express, MySQL, MVC + Service Layer, React and Bootstrap.
    - Goal: establish the project architecture and core features.
-   - Verification: inspect layer boundaries, run backend tests and frontend build.
+   - Implemented: API, schema, Redis sessions, student authentication, role checks, event publishing, registrations, waitlisting and React client.
+   - Verification: backend unit/API tests and frontend production build.
 2. Replace JWT authentication with Redis-backed express-session.
    - Goal: store sessions in Redis and use secure HttpOnly cookies.
    - Verification: review session regeneration, cookie flags, logout and session expiry.
